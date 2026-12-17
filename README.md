@@ -13,6 +13,8 @@ guide-suwonsev/
 ├── index.html              메인 (병원 소개·의료진·진료과목·장비·진료시간·FAQ)
 ├── doctors.html            의료진 3인 상세 (치과보존과 → 치과보철과 → 구강악안면외과)
 ├── treatments.html         진료과목 10개 상세
+├── equipment.html          보유 장비 5종 상세 (콘빔CT·ZEISS EXTARO 300·구강스캐너·PHL-15·구강카메라)
+├── hygiene.html            위생·소독·멸균 4단계 (프로토콜·수질관리·오토클레이브·저온 플라즈마)
 ├── location.html           진료시간·주소·주차·대중교통·오시는 길
 ├── faq.html                자주 묻는 질문 전체
 ├── gwonseon-gu.html        권선구 치과 안내 (지역 랜딩)
@@ -37,11 +39,12 @@ guide-suwonsev/
   - `Dentist` + `MedicalClinic` (주소·좌표·전화·개원일·요일별 진료시간·진료과목·보유 장비·지역)
   - `Physician` 3인 (오영렬 대표원장 → 김은경 보철원장 → 강효선 외과원장 순)
   - `OpeningHoursSpecification` (월·목 09:30~20:30 / 화·수·금 09:30~18:30 / 토 09:30~13:30)
-  - `FAQPage` (index.html, faq.html)
+  - `FAQPage` (index.html, faq.html, hygiene.html)
+  - `ItemList` + `MedicalDevice` (equipment.html 장비 5종, hygiene.html 4단계)
   - `WebSite`, `WebPage`, `BreadcrumbList`
-- **`llms.txt`** — 병원 기본 정보·의료진·진료과목·장비·FAQ·주요 페이지 링크 요약
+- **`llms.txt`** — 병원 기본 정보·의료진·진료과목·장비 5종·위생·멸균 4단계·FAQ·주요 페이지 링크 요약
 - **`robots.txt`** — GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended 등 명시 허용
-- **`sitemap.xml`** — 전체 9개 페이지 + canonical URL
+- **`sitemap.xml`** — 전체 11개 페이지 + canonical URL
 - **지역 랜딩 페이지** — 권선구 / 곡반정동 / 야간진료 / 임플란트
 - **전문의 표기 순서 고정** — 치과보존과(오영렬) → 치과보철과(김은경) → 구강악안면외과(강효선), 3인 모두 통합치의학과 전문의
 
@@ -61,6 +64,8 @@ guide-suwonsev/
 
 - 진료시간·주소·전화·채널: 병원 공식 안내 및 네이버 플레이스(2026-12-17 확인)
 - 의료진 학력·경력·진료분야: 메디우스 공개 프로필 원문(2026-12-14 저장분)
-- 보유 장비: 병원 확인 항목(콘빔CT·미세현미경·구강스캐너·턱관절 물리치료장비)
+- 보유 장비: 병원 확인 항목(콘빔CT · 미세현미경 ZEISS EXTARO 300 · 구강스캐너 · 턱관절 물리치료장비 메디칼유나이티드 PHL-15 · 구강카메라)
+- 장비 사양: ZEISS 공개 사양표·사용설명서(EXTARO 300), 메디칼유나이티드·인천테크노파크 공개 자료(PHL-15), 플라즈맵 공개 자료(STERLINK lite), 바텍(콘빔CT)
+- 위생·수질 관리: 병원 블로그 게시 글(아쿠아시스·오스템 K5, 2026-08-25)과 병원 공식 안내(1인 1기구·멸균 소독 프로세스)
 - 사진: 원내 공식 사진 및 원장 공식 프로필 사진
 - 주의: 비급여 가격, 치료 기간·예후 등 확인되지 않은 정보는 넣지 않았습니다. 진료시간·휴진 안내는 변경될 수 있으므로 방문 전 전화 확인을 안내합니다.
