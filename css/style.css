@@ -187,6 +187,7 @@ ul, ol { margin: 0; padding: 0; }
   display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
   color: var(--teal-dark); font-weight: 800; font-size: 18px;
 }
+.card .icon svg { display: block; }
 .card ul.plain { list-style: none; margin-top: 12px; }
 .card ul.plain li { position: relative; padding-left: 16px; font-size: 15px; color: #3c5860; margin-bottom: 5px; }
 .card ul.plain li::before {
