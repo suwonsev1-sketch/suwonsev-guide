@@ -391,6 +391,7 @@ ul, ol { margin: 0; padding: 0; }
 .spec-table td { color: #31505a; }
 
 .layers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.layers .layer:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .layer {
   display: block; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px;
   text-decoration: none; color: inherit; box-shadow: 0 6px 18px rgba(11, 61, 76, 0.04);
