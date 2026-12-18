@@ -490,3 +490,17 @@ ul, ol { margin: 0; padding: 0; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* --- 원장 카드 핵심 학력·수련·자격 요약 --- */
+.doctor-mini { list-style: none; margin: 0 0 12px; padding: 0; font-size: 13.5px; line-height: 1.55; color: #46626c; }
+.doctor-mini li { position: relative; padding-left: 13px; }
+.doctor-mini li::before { content: "·"; position: absolute; left: 3px; color: var(--teal); font-weight: 800; }
+
+/* --- 증상·치료 기준 FAQ의 참고 블로그 글 --- */
+.faq-src { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.faq-src-label { display: block; font-size: 12.5px; font-weight: 800; letter-spacing: 0.04em; color: var(--teal-dark); margin-bottom: 6px; }
+.faq-src ul { list-style: none; margin: 0; padding: 0; }
+.faq-src li { font-size: 13.5px; line-height: 1.5; margin: 0 0 4px; }
+.faq-src li a { color: #1f5c68; text-decoration: underline; text-underline-offset: 2px; }
+.faq-src li a:hover { color: var(--navy); }
+.faq-src-date { margin-left: 6px; font-size: 12px; color: var(--muted); }
