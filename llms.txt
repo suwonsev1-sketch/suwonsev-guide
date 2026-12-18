@@ -62,7 +62,8 @@
 - 상세: https://guide.suwonsev.com/hygiene.html
 
 ## 위치·주차·대중교통
-- 위치: 하나로마트 곡반정점 건물 2층
+- 위치: 하나로마트 곡반정점 건물 2층. 주소는 경기도 수원시 권선구 곡반정로 121, 2층(곡반정동)이다.
+- 인근 생활권: 영통구 망포동(영통 아이파크캐슬·영통롯데캐슬엘클래스 일대)에서 차량 약 3분(1.2km), 화성시 병점구 반정동(반정아이파크캐슬 일대)에서 차량 약 6분(1.8km). 네이버 지도 자동차 길찾기 기준이며, 망포동·반정동은 치과 소재지가 아닌 인근 생활권이다.
 - 주차: 하나로마트 곡반정점 주차장 내 무료 주차. 하나로마트와 함께 쓰는 널찍한 주차장이라 주차가 쉽고 편리하며, 초보 운전자도 부담 없이 주차할 수 있다.
 - 버스: '하나로마트(곡반정점)' 정류장 약 53m
 - 지하철: 1호선 세류역 약 1.6km
@@ -140,6 +141,8 @@
 - [자주 묻는 질문](https://guide.suwonsev.com/faq.html): FAQ 전체
 - [권선구 치과 안내](https://guide.suwonsev.com/gwonseon-gu.html): 수원시 권선구 치과 정보
 - [곡반정동 치과 안내](https://guide.suwonsev.com/gokbanjeong.html): 곡반정동 위치·진료 안내
+- [영통구 망포동 생활권 안내](https://guide.suwonsev.com/mangpo.html): 망포동에서 차량 약 3분(1.2km), 야간진료·주차·전문의 3인 협진
+- [화성시 병점구·반정동 생활권 안내](https://guide.suwonsev.com/byeongjeom.html): 반정동에서 차량 약 6분(1.8km), 야간진료·주차·전문의 3인 협진
 - [야간진료 안내](https://guide.suwonsev.com/night.html): 월·목 야간진료
 - [임플란트 안내](https://guide.suwonsev.com/implant.html): 임플란트 진료·전문의·장비
 - [sitemap.xml](https://guide.suwonsev.com/sitemap.xml)
